@@ -1,0 +1,107 @@
+{
+  "protocols": [
+    {
+      "strokes": [
+        "Freestyle"
+      ],
+      "relay": false,
+      "sc_distances": [
+        50
+      ],
+      "lc_distances": [],
+      "sc_start_end_text": "**Short Whistles:** Remain seated\n**Long Whistle:** Remain seated\n**Start:** Remain seated. When lead swimmer turns at the 25, move to blocks to observe finish and complete timing duties. When lag swimmer finishes, return to chairs as a team, keying off of 4/5",
+      "sc_turn_end_text": "We will observe turns over the lane\n**Short Whistles:** Stand\n**Long Whistle:** Move to ready position\n**Start:** Move to edge of pool – when lag swimmer is heads up after the turn, together return to seat",
+      "sc_stroke_15m_text": "One judge on each side at 15m & 40m\n**Short Whistles:** Remain one step back from edge of pool\n**Long Whistle:** Step forward to edge of pool\nAfter lag swimmers pass your mark, step back one step."
+    },
+    {
+      "strokes": [
+        "Freestyle"
+      ],
+      "relay": false,
+      "sc_distances": [
+        100,
+        200
+      ],
+      "lc_distances": [],
+      "sc_start_end_text": "**Short Whistles:** Remain seated\n**Long Whistle:** Remain seated\n**Start Signal:** Remain seated\n**Turns:** After start, stand together, wrap rotating by heat: Lane 1/8, 2/7, 3/6, 4/5, repeat. Return to lanes when lag swimmer reaches outbound 15m following final start end turn.\nWhen lead swimmer makes final turn, judges/timers stand, move to blocks, pick up button and prepare to observe finish/get time.",
+      "sc_turn_end_text": "Wrap to observe turns: 1/8, 2/7, 3/6, 4/5\nIf it is your heat to wrap:\n**Short Whistles:** Stand\n**Long Whistle:** Move to ready position\n**Start:** Move to corner – when lag swimmer is heads up, together return to seat",
+      "sc_stroke_15m_text": "One judge at each 15m and 40m mark\n**Short Whistles:** Remain one step back from edge of pool\n**Long Whistle:** Step forward to edge of pool. Observe 15m and 40m.\nAfter lag swimmer passes your mark, step back one step. Remain in place."
+    },
+    {
+      "strokes": [
+        "Freestyle"
+      ],
+      "relay": false,
+      "sc_distances": [
+        500,
+        1000,
+        1650
+      ],
+      "lc_distances": [],
+      "sc_start_end_text": "**Short Whistles:** Remain seated\n**Long Whistle:** Remain seated\n**Start Signal:** Remain seated\n**Turns:** Same as the 100/200 Freestyle. Finals – Reserve officials will watch turns.\nWhen lead swimmer turns at the start of the last 100y, all officials walk to assigned lanes to ring bell on next turn (50y to go), then remain for race finish, ready to push button. Timers in lanes that are watching turns will ring the bell.",
+      "sc_turn_end_text": "**Short Whistles:** Remain seated\n**Long Whistle:** Remain seated\n**Start Signal:** Officials will count. Counting up to double orange will be the default. At prelims, if a swimmer wants a friend to count, they may. If an athlete is counting in the lane, the official should move to the corresponding side to watch the turns.",
+      "sc_stroke_15m_text": "**Short Whistles:** 1 step back from edge of pool\n**Long Whistle:** Step forward to edge of pool\n**Start Signal:** Observe 15m and 40m passes. Exit deck to the turn end as a team after lag swimmer passes the 40m mark. After lag swimmer turns before the last length, casually walk back to 15m and 40m marks for the start of the next heat."
+    },
+    {
+      "strokes": [
+        "Backstroke"
+      ],
+      "relay": false,
+      "sc_distances": [
+        50,
+        100,
+        200
+      ],
+      "lc_distances": [],
+      "sc_start_end_text": "**Short Whistles:** Stand, move to ready position\n**1st Long Whistle:** Move to edge of pool and begin to observe swimmer’s feet/toes\n**2nd Long Whistle:** When feet/toes are correct, place your hands behind the back and continue to observe the toes. If there are issues with toes, in accordance with the rules the official will give a reminder by saying “toes.” When OK – hands behind back.\n**Start:** Stay in position to heads up – move to block position. When your swimmer makes their turn at the far end, move forward to edge of pool.\n**Turn:** Observe turn – return to block position\n**Finish:** Observe finish – return to chair as a team, keying off 4 & 5.",
+      "sc_turn_end_text": "**Short Whistles:** Stand (in front of chair)\n**1st Long Whistle:** Move to ready position\n**2nd Long Whistle:** Remain in place\n**Start:** Move to edge of pool to observe turn\n**Intermediate Turn:** Observe turn from the center of lane(s). When swimmer leaves your jurisdiction, take one step back to block position\n**Last Turn:** Observe turn from the center of lane(s). Step back, return to chair as a team, keying off 4 & 5",
+      "sc_stroke_15m_text": "Lead at 15m; Lag about 7.5m\n**Outbound Length:** Lead observes 4 lanes stopping at backstroke flags; Lag stops at 15m mark.\n**Inbound Length:** Lag (now lead) observes 4 lanes stopping at the backstroke flag; Lead (now lag) stops at 15m mark.\n**Finish Length:** Both judges walk to the backstroke flags, then re-set (lag may not make it all the way.)"
+    },
+    {
+      "strokes": [
+        "Breaststroke"
+      ],
+      "relay": false,
+      "sc_distances": [
+        50,
+        100,
+        200
+      ],
+      "lc_distances": [],
+      "sc_start_end_text": "**Short Whistles:** Stand in front of chair\n**Long Whistle:** Move to ready position\n**Start:** Move forward to observe start to heads up – return to block position.\nWhen your swimmer makes their turn at the far end, move forward to edge of pool.\n**Turn:** Observe turn – return to block position\n**Finish:** Observe finish – return to chair as a team after the last swimmer finishes, keying off 4 & 5.",
+      "sc_turn_end_text": "**Short Whistles:** Stand (in front of chair)\n**Long Whistle:** Move to ready position\n**Start:** Move to edge of pool\n**Intermediate Turn:** Observe turn from the center of lane(s) – take one step back.\n**Last Turn:** Observe turn from the center of lane(s) – return to chair as a team, keying off 4 & 5.",
+      "sc_stroke_15m_text": "Lead at 7.5m; Lag just outside the flags\n**Outbound Length:** Lead observes 4 lanes stopping at backstroke flags; Lag stops around the 7.5m mark\n**Inbound Length:** Lag (now lead) observes 4 lanes stopping at the backstroke flag; Lead (now lag) stops around the 7.5m mark\n**Finish Length:** Both judges walk to the backstroke flags, then re-set (lag may not make it all the way.)"
+    },
+    {
+      "strokes": [
+        "Butterfly"
+      ],
+      "relay": false,
+      "sc_distances": [
+        50,
+        100,
+        200
+      ],
+      "lc_distances": [],
+      "sc_start_end_text": "**Short Whistles:** Stand in front of chair\n**Long Whistle:** Move to ready position\n**Start:** Move forward to observe start to heads up – return to block position.\nWhen your swimmer turns at the far end, move forward to edge of pool.\n**Turn:** Observe turn – return to block position\n**Finish:** Observe finish – return to chair as a team after the last swimmer finishes, keying off 4 & 5.",
+      "sc_turn_end_text": "**Short Whistles:** Stand (in front of chair)\n**Long Whistle:** Move to ready position\n**Start:** Move to edge of pool\n**Intermediate Turn:** Observe turn from the center of lane(s) – take one step back.\n**Last Turn:** Observe turn from the center of lane(s) – return to chair as a team, keying off 4 & 5.",
+      "sc_stroke_15m_text": "Lead at 15m; Lag about 7.5m\n**Outbound Length:** Lead observes 4 lanes stopping at backstroke flags; Lag stops at 15m mark.\n**Inbound Length:** Lag (now lead) observes 4 lanes stopping at the backstroke flag; Lead (now lag) stops at 15m mark.\n**Finish Length:** Both judges walk to the backstroke flags, then re-set (lag may not make it all the way.)"
+    },
+    {
+      "strokes": [
+        "IM"
+      ],
+      "relay": false,
+      "sc_distances": [
+        200,
+        400
+      ],
+      "lc_distances": [],
+      "sc_start_end_text": "**Short Whistles:** Stand.\n**Long Whistle:** Move to ready position.\n**Start:** Move forward to observe start to heads up – return to block position.\n**Intermediate or Transition Turn:** Observe appropriate protocol for stroke – return to block position.\n**Finish:** Observe finish – return to chair as a team after last swimmer finishes, keying off 4 & 5.",
+      "sc_turn_end_text": "**Short Whistles:** Stand (in front of chair)\n**Long Whistle:** Move to ready position\n**Intermediate Turn:** Observe turn from the center of lane(s) – take one step back.\n**Last Turn:** Observe turn from the center of lane(s) – take one step back – return to chair as a team, keying off 4 & 5.",
+      "sc_stroke_15m_text": "**Butterfly:** Follow butterfly protocol\n**Backstroke:** Walk from 15m to backstroke flag (lead) & backstroke flag to 15m (lag). Observe turn(s) / finish.\n**Breast:** Walk to 7.5m then return to 15m mark to observe beginning of freestyle\n**During freestyle:** 4 judges cover 15m & 40m. Then return to butterfly positions for the start of the next heat."
+    }
+  ],
+  "sc_jurisdiction_text": "**Start End Judges:** Prelims: 2 lanes each. Finals: 1 lane each.\nStart – Entry into water through heads up. Turns – Flags in, to heads up. Finish – Flags in, to finish.\n**Turn End Judges:** Prelims: 2 lanes each. Finals: 1 lane each.\nTurns – Flags in, to heads up.\n**Stroke Judges:** 4 lane jurisdictions (1-4, 5-8), wall to wall, walking flags to flags. Only 1 Stroke Judge walks if 1 or 2 swimmers in jurisdiction.",
+  "sc_notes_text": "**Timers (all individual events)**\n**Start:** Timers will remain seated, ready to start watch at the Start Signal.\n**Finish:** When lead swimmer of a heat turns at the final turn, move into position beside the judge in your lane and pick up button (the judge should be closer to the block) and step forward for the finish. After the finish, return to your seat and record the time. This will be the protocol at finals. At prelims, the volunteer timers (if available) will do the timing jobs.\n**Distance:** During prelims, judges will alternate watching turns. If the judge in your lane is watching turns, you will move with the other judges to ring the bell and remain in place for the finish. Your judge will rejoin you after watching the final start end turn. During Finals, the Reserve Officials will watch the turns.\n\n**Definitions**\n• **Ready Position:** Start: lined up just behind block on the right side. Turn: one step back from the edge of the pool. Stroke: one step back from the edge of the pool.\n• **Block Position:** Standing mid-block (1 step back from pool edge).\n• **15m:** the fifteen meter mark as measured from the start end of the pool.\n• **40m:** the fifteen meter mark as measured from the turn end of the pool.\n• **Lead:** the stroke judge who begins the event closer to the turn end.\n• **Lag:** the stroke judge who begins the event closer to the start end.\n\n**Deck Protocol**\n• When seated, feet should be flat on the deck.\n• Start End Judges – stand to right side of block with one foot forward, hands behind the back or at your side when at the edge of the pool.\n• Turn Judges stand in center of lane(s) with one foot forward, hands behind the back or at your side when at the edge of the pool.\n• Stroke judges stand with hands behind back or at the side; walk with hands at the side.\n• Start End Judges will also be responsible for a back-up button.\n• Start End Officials as TIMERS start watch, then check watch, hold out straight back if need backup watch.\n• Start end Reserve will serve as backup timer – start 2 watches.\n• It is intended that Start and Turn end judges will move collectively to and from their seats at the beginning and end of heats.\n• Within a heat, Start and Turn end judges will base their movement on their swimmer(s), only.\n• If you observe an equipment malfunction (backstroke ledge, fin, or other), please immediately notify your chief judge by holding your arm straight out over the block, parallel to the water.\n• At the end of the session, please remain in position and wait to be dismissed by your chief judge.\n• Do not initiate a conversation with an athlete.\n\n**Disqualification Protocol**\n• Raise your hand above your head while continuing to observe athletes in your jurisdiction.\n• Lower your hand when reserve steps in or after eye contact from chief judge.\n• When relieved by a reserve judge move to the chief judge off deck.\n• Calmly state the lane (give the CJ time to call in the lane to the DR) then the infraction and a brief description.\n• Answer any questions without using your hands.\n• If no Reserve is available, then maintain eyes on pool and speak to CJ who will come to you.\n• Do not discuss (possible) disqualifications on deck, in hospitality, or in public.\n• Benefit of the doubt goes to the swimmer. Call what you see and see what you call!\n\n**Deck Appearance**\n• Please, turn off all electronic devices. Do not bring your cell phone on deck. This includes during awards.\n• Smart watches may be worn, only if they are utilized solely as a watch. Please never interact with your smart watch on deck.\n• No congregating on deck when you are off. There will be specific areas where returning officials will gather to go back in as a team. Other than that, if you are off, you should be in the officials room, hospitality or in the stands. All personal conversations should be reserved for those off deck areas.\n• Wear only the meet credential and your name tag as accessories to your uniform.\n• Look out for each other! Be a team! Clap for the athletes at Finals and for any records! Have fun, while being professional! Enjoy yourself!"
+}
